@@ -1,0 +1,5 @@
+# Secrets: holds your personal Genius API token
+config.sh
+
+# Python virtual environment (not used by this Bash project)
+venv/
